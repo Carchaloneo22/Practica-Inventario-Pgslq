@@ -1,0 +1,7 @@
+CREATE OR REPLACE FUNCTION fun_otra_suma(wvalor1 INTEGER, wvalor2 INTEGER) RETURNS INT AS
+$$
+    BEGIN
+        RETURN $1 + $2;
+    END;
+$$
+LANGUAGE PLPGSQL;
